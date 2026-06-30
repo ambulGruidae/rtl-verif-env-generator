@@ -1,0 +1,4 @@
+interface:
+  display_name: "RTL Verif Env Generator"
+  short_description: "Generate RTL pytest DUT environments with FST waves"
+  default_prompt: "Use $rtl-verif-env-generator to generate a generic verification environment for this RTL folder and top module."
